@@ -37,7 +37,7 @@ def format_phone(raw_phone: str) -> str:
     #   добавочный: доб., доб, доб.XXXX, доб XXXX
     pattern = re.compile(
         r"(\+7|8)?[\s\(-]*(\d{3})[\s\)-]*(\d{3})[\s-]*(\d{2})[\s-]*(\d{2})"
-        r"(?:\s*(?:доб\.?|доб|ext\.?)\s*(\d+))?",
+        r"(?:\s*\(?\s*(?:доб\.?|доб|ext\.?)\s*(\d+)\s*\)?)?",
         re.IGNORECASE
     )
     match = pattern.search(raw_phone)
